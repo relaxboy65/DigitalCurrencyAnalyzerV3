@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>تحلیل ارزهای دیجیتال و بازار فارکس | ورود</title>
+    <link rel="icon" type="image/png" href="/images/favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            background: var(--color-white);
+            font-family: var(--font-main);
+        }
+
+        .login-wrapper {
+            width: 440px;
+            background: var(--color-white);
+            border: 1px solid var(--color-secondary);
+            border-radius: 14px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+            padding: 40px 30px;
+            text-align: center;
+        }
+
+            .login-wrapper img {
+                width: 320px;
+                margin-bottom: 40px;
+            }
+
+            .login-wrapper h1 {
+                font-size: 20px;
+                color: var(--color-primary);
+                margin-bottom: 24px;
+                font-weight: 700;
+            }
+
+            .login-wrapper h2 {
+                font-size: 15px;
+                color: var(--color-secondary);
+                margin-bottom: 40px;
+                line-height: 2;
+                white-space: pre-line;
+                font-weight: 400;
+            }
+
+        .form-label {
+            display: block;
+            width: 280px;
+            margin: 0 auto 6px;
+            text-align: right;
+            font-size: 13px;
+            color: var(--color-secondary);
+        }
+
+        .form-input {
+            width: 280px;
+            margin: 0 auto 20px;
+            padding: 12px;
+            border: 1px solid var(--color-secondary);
+            border-radius: 8px;
+            font-size: 14px;
+            text-align: center;
+        }
+
+        .form-actions {
+            width: 280px;
+            margin: 16px auto;
+            text-align: right;
+            font-size: 13px;
+            color: var(--color-secondary);
+        }
+
+        .btn {
+            width: 280px;
+            padding: 14px;
+            background: var(--color-primary);
+            border: none;
+            border-radius: 10px;
+            color: var(--color-white);
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            margin: 0 auto;
+            display: block;
+        }
+
+            .btn:hover {
+                background: var(--color-black);
+            }
+
+        .alt-actions {
+            width: 280px;
+            margin: 20px auto 0;
+            text-align: right;
+            font-size: 13px;
+            color: var(--color-secondary);
+        }
+
+            .alt-actions a {
+                color: var(--color-primary);
+                text-decoration: none;
+                font-weight: bold;
+                cursor: pointer;
+            }
+
+        .message {
+            margin-top: 10px;
+            font-size: 13px;
+            text-align: center;
+        }
+
+        .error {
+            color: red;
+        }
+
+        .success {
+            color: green;
+        }
+
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-wrapper">
+        <img src="/images/Logo.png" alt="لوگو">
+        <h1>سامانه هوشمند تحلیل ارزهای دیجیتال و بازار فارکس</h1>
+        <h2>قدرت تحلیل هوشمند در دستان شما</h2>
+
+        <!-- فرم ورود -->
+        <form id="loginForm">
+            <label for="username" class="form-label">نام کاربری</label>
+            <input type="text" id="username" class="form-input" required>
+
+            <label for="password" class="form-label">رمز عبور</label>
+            <input type="password" id="password" class="form-input" required>
+
+            <div class="form-actions">
+                <label><input type="checkbox" id="rememberMe"> مرا به خاطر بسپار</label>
+            </div>
+
+            <button type="submit" class="btn">ورود</button>
+
+            <div class="alt-actions">
+                حساب کاربری ندارید؟ <a href="/signup.html">ثبت‌نام</a> <br>
+                <a href="#" onclick="showForgotForm()">فراموشی رمز عبور؟</a>
+            </div>
+        </form>
+
+        <!-- فرم فراموشی رمز (مرحله اول) -->
+        <form id="forgotForm" class="hidden">
+            <label class="form-label">نام کاربری</label>
+            <input type="text" id="forgotUsername" class="form-input" required>
+
+            <label class="form-label">موبایل</label>
+            <input type="text" id="forgotMobile" class="form-input" required>
+
+            <button type="button" class="btn" onclick="requestReset()">مرحله بعد</button>
+            <div id="forgotMsg" class="message"></div>
+        </form>
+
+        <!-- فرم تغییر رمز (مرحله دوم) -->
+        <form id="resetForm" class="hidden">
+            <p style="font-size:13px; color:var(--color-secondary); margin-bottom:10px;">
+                لطفاً کدی که در برنامه Authenticator (مثل Google Authenticator یا Microsoft Authenticator) برای این حساب نمایش داده می‌شود را وارد کنید.
+            </p>
+
+            <label class="form-label">نام کاربری</label>
+            <input type="text" id="resetUsername" class="form-input" required>
+
+            <label class="form-label">کد دریافتی از نرم‌افزار</label>
+            <input type="text" id="resetCode" class="form-input" required>
+
+            <label class="form-label">رمز جدید</label>
+            <input type="password" id="resetPassword" class="form-input" required>
+            <p style="font-size:12px; color:var(--color-secondary); margin-top:-15px; margin-bottom:15px;">
+                رمز عبور باید حداقل ۸ کاراکتر باشد و شامل یک حرف بزرگ (A-Z)، یک عدد (0-9) و یک علامت خاص (!@#$%^&*).
+            </p>
+
+            <button type="button" class="btn" onclick="verifyReset()">تغییر رمز</button>
+            <div id="resetMsg" class="message"></div>
+        </form>
+
+
+
+        <div id="loginMsg" class="message"></div>
+    </div>
+    <script>
+        // ورود
+        document.getElementById("loginForm").addEventListener("submit", async (e) => {
+            e.preventDefault();
+            const username = document.getElementById("username").value.trim();
+            const password = document.getElementById("password").value.trim();
+            const msg = document.getElementById("loginMsg");
+
+            try {
+                const res = await fetch("/api/login", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ username, password })
+                });
+
+                if (res.ok) {
+                    const data = await res.json();
+                    localStorage.setItem("jwt", data.token);
+
+                    const profileRes = await fetch("/user/profile", {
+                        headers: { "Authorization": "Bearer " + data.token }
+                    });
+
+                    if (profileRes.ok) {
+                        const profile = await profileRes.json();
+                        msg.textContent = "✅ ورود موفقیت‌آمیز";
+                        msg.className = "message success";
+                        setTimeout(() => {
+                            window.location.href = profile.role === "Admin" ? "/admin.html" : "/user.html";
+                        }, 1000);
+                    } else {
+                        msg.textContent = "✅ ورود موفقیت‌آمیز";
+                        msg.className = "message success";
+                        setTimeout(() => { window.location.href = "/user.html"; }, 1000);
+                    }
+                } else {
+                    const err = await res.json();
+                    msg.textContent = "❌ ورود ناموفق: " + (err.message || "");
+                    msg.className = "message error";
+                }
+            } catch (err) {
+                msg.textContent = "❌ خطا در ارتباط با سرور";
+                msg.className = "message error";
+            }
+        });
+
+        // نمایش فرم فراموشی
+        function showForgotForm() {
+            document.getElementById("loginForm").classList.add("hidden");
+            document.getElementById("forgotForm").classList.remove("hidden");
+        }
+
+        // درخواست کد بازیابی
+        async function requestReset() {
+            const username = document.getElementById("forgotUsername").value.trim();
+            const mobile = document.getElementById("forgotMobile").value.trim();
+            const msg = document.getElementById("forgotMsg");
+
+            try {
+                const res = await fetch("/api/forgot-password/request", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ username, mobile })
+                });
+                if (res.ok) {
+                    msg.textContent = "✅ کد ارسال شد";
+                    msg.className = "message success";
+                    document.getElementById("forgotForm").classList.add("hidden");
+                    document.getElementById("resetForm").classList.remove("hidden");
+                    document.getElementById("resetUsername").value = username; // پر کردن خودکار
+                } else {
+                    const err = await res.json();
+                    msg.textContent = "❌ " + (err.message || "خطا");
+                    msg.className = "message error";
+                }
+            } catch {
+                msg.textContent = "❌ خطای ارتباط با سرور";
+                msg.className = "message error";
+            }
+        }
+
+
+        function validatePassword(pw) {
+            const regex = /^(?=.*[A-Z])(?=.*\d)(?=.*[!@#$%^&*]).{8,}$/;
+            return regex.test(pw);
+        }
+
+        async function verifyReset() {
+            const username = document.getElementById("resetUsername").value.trim();
+            const code = document.getElementById("resetCode").value.trim();
+            const newPassword = document.getElementById("resetPassword").value.trim();
+            const msg = document.getElementById("resetMsg");
+
+            if (!validatePassword(newPassword)) {
+                msg.textContent = "❌ رمز عبور باید حداقل ۸ کاراکتر و شامل یک حرف بزرگ، یک عدد و یک علامت خاص باشد.";
+                msg.className = "message error";
+                return;
+            }
+
+            try {
+                const res = await fetch("/api/forgot-password/verify", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ username, code, newPassword })
+                });
+                if (res.ok) {
+                    msg.textContent = "✅ رمز عبور تغییر یافت";
+                    msg.className = "message success";
+                    setTimeout(() => { window.location.href = "/login.html"; }, 1500);
+                } else {
+                    const err = await res.json();
+                    msg.textContent = "❌ " + (err.message || "خطا");
+                    msg.className = "message error";
+                }
+            } catch {
+                msg.textContent = "❌ خطای ارتباط با سرور";
+                msg.className = "message error";
+            }
+        }
+
+
+
+        // تأیید کد و تغییر رمز
+        async function verifyReset() {
+            const username = document.getElementById("resetUsername").value.trim();
+            const code = document.getElementById("resetCode").value.trim();
+            const newPassword = document.getElementById("resetPassword").value.trim();
+            const msg = document.getElementById("resetMsg");
+
+            try {
+                const res = await fetch("/api/forgot-password/verify", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ username, code, newPassword })
+                });
+                if (res.ok) {
+                    msg.textContent = "✅ رمز عبور تغییر یافت";
+                    msg.className = "message success";
+                    setTimeout(() => { window.location.href = "/login.html"; }, 1500);
+                } else {
+                    const err = await res.json();
+                    msg.textContent = "❌ " + (err.message || "خطا");
+                    msg.className = "message error";
+                }
+            } catch {
+                msg.textContent = "❌ خطای ارتباط با سرور";
+                msg.className = "message error";
+            }
+        }
+    </script>
+</body>
+</html>

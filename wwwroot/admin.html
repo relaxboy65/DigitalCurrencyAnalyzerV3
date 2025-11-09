@@ -1,0 +1,210 @@
+﻿<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>پنل مدیریت</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/png" href="/images/favicon.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="layout">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <button class="collapse-btn" onclick="toggleSidebar()">☰ <span class="label">منو</span></button>
+
+            <ul class="active">
+                <li>
+                    <button onclick="showHome()">
+                        <span class="icon">🏠</span>
+                        <span class="label">خانه</span>
+                    </button>
+                </li>
+            </ul>
+
+            <!-- مدیریت کاربران -->
+            <h3 onclick="toggleMenu(this)">
+                <span class="icon">👥</span>
+                <span class="label">مدیریت کاربران</span>
+            </h3>
+            <ul>
+                <li>
+                    <button onclick="loadUsers('view')">
+                        <span class="icon">📥</span>
+                        <span class="label">نمایش کاربران</span>
+                    </button>
+                </li>
+                <li>
+                    <button onclick="loadUsers('manage')">
+                        <span class="icon">⚙️</span>
+                        <span class="label">مدیریت کاربران</span>
+                    </button>
+                </li>
+                <li>
+                    <button onclick="showAddUserForm()">
+                        <span class="icon">➕</span>
+                        <span class="label">ایجاد کاربر</span>
+                    </button>
+                </li>
+            </ul>
+
+            <!-- مدیریت ارزها -->
+            <h3 onclick="toggleMenu(this)">
+                <span class="icon">💱</span>
+                <span class="label">مدیریت ارزها</span>
+            </h3>
+            <ul>
+                <li>
+                    <button onclick="loadSymbols('view')">
+                        <span class="icon">📥</span>
+                        <span class="label">نمایش ارزها</span>
+                    </button>
+                </li>
+                <li>
+                    <button onclick="loadSymbols('manage')">
+                        <span class="icon">⚙️</span>
+                        <span class="label">مدیریت ارزها</span>
+                    </button>
+                </li>
+                <li>
+                    <button onclick="showAddSymbolForm()">
+                        <span class="icon">➕</span>
+                        <span class="label">ایجاد ارز</span>
+                    </button>
+                </li>
+            </ul>
+
+            <!-- مدیریت اشتراک‌ها -->
+            <h3 onclick="toggleMenu(this)">
+                <span class="icon">📅</span>
+                <span class="label">مدیریت اشتراک‌ها</span>
+            </h3>
+            <ul>
+                <li>
+                    <button onclick="loadSubscriptions()">
+                        <span class="icon">📅</span>
+                        <span class="label">نمایش اشتراک‌ها</span>
+                    </button>
+                </li>
+            </ul>
+
+            <!-- مدیریت فیش‌ها -->
+            <h3 onclick="toggleMenu(this)">
+                <span class="icon">📑</span>
+                <span class="label">مدیریت فیش‌ها</span>
+            </h3>
+            <ul>
+                <li>
+                    <button onclick="loadReceipts()">
+                        <span class="icon">📑</span>
+                        <span class="label">فیش‌های واریزی</span>
+                    </button>
+                </li>
+            </ul>
+
+            <button class="logout-btn" onclick="logout()">
+                <span class="icon">⏻</span>
+                <span class="label">خروج</span>
+            </button>
+        </aside>
+
+
+        <!-- Main content -->
+        <main class="container">
+            <!-- Top Bar -->
+            <div class="topbar">
+                <div class="right"><span id="userInfo">👤 نام و نام خانوادگی</span></div>
+                <div class="center"><span id="subscriptionInfo">📅 اشتراک فعال</span></div>
+                <div class="left"><span id="clock">🕒 تاریخ و ساعت</span></div>
+            </div>
+
+            <!-- بخش مرکزی -->
+            <div id="contentArea">
+                <div class="content-wrap" id="contentWrap">
+                    <img src="/images/Logo.png" alt="لوگو" class="logo-bg">
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Delete modal -->
+    <div id="deleteModal" class="modal">
+        <div class="modal-content">
+            <p>آیا مطمئن هستید که می‌خواهید این کاربر را حذف کنید؟</p>
+            <button class="btn-delete" onclick="confirmDelete()">بله، حذف شود</button>
+            <button class="btn-cancel" onclick="closeDeleteModal()">انصراف</button>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="admin-userslist.js"></script>
+    <script src="admin-usersadd.js"></script>
+    <script src="admin-usersedit.js"></script>
+    <script src="admin-usersdelete.js"></script>
+    <script src="admin-symbols.js"></script>
+    <script src="admin-receipts.js"></script>
+    <script src="admin-subscriptions.js"></script>
+    <script src="common.js"></script>
+
+    <script>
+        function toggleSidebar() {
+            const sidebar = document.getElementById("sidebar");
+            const layout = document.querySelector(".layout");
+            sidebar.classList.toggle("collapsed");
+            layout.classList.toggle("sidebar-collapsed");
+        }
+
+        function toggleMenu(headerEl) {
+            const list = headerEl.nextElementSibling;
+            if (list) list.classList.toggle("active");
+        }
+
+        function showHome() {
+            clearContent();
+            document.getElementById("contentWrap").innerHTML =
+                '<div class="home"><img src="/images/Logo.png" alt="لوگو" class="logo-bg"></div>';
+        }
+
+        function clearContent() {
+            document.getElementById("contentWrap").innerHTML = "";
+        }
+
+        // لود کردن یک بخش HTML (اگر فایل html جدا داری)
+        function loadSection(file) {
+            clearContent();
+            fetch(file)
+                .then(res => res.text())
+                .then(html => {
+                    const wrap = document.getElementById("contentWrap");
+                    wrap.innerHTML = html;
+
+                    // اجرای اسکریپت‌های داخل فایل
+                    wrap.querySelectorAll("script").forEach(oldScript => {
+                        const newScript = document.createElement("script");
+                        if (oldScript.src) {
+                            newScript.src = oldScript.src;
+                        } else {
+                            newScript.textContent = oldScript.textContent;
+                        }
+                        document.body.appendChild(newScript);
+                    });
+
+                    // اجرای تابع اصلی هر بخش در صورت وجود
+                    if (typeof loadReceipts === "function") {
+                        loadReceipts();
+                    }
+                    if (typeof loadSubscriptions === "function") {
+                        loadSubscriptions();
+                    }
+                    if (typeof loadUsers === "function") {
+                        loadUsers("view");
+                    }
+                })
+                .catch(err => {
+                    document.getElementById("contentWrap").innerHTML = "<p>❌ خطا در بارگذاری بخش</p>";
+                    console.error("Load section error:", err);
+                });
+        }
+    </script>
+</body>
+</html>

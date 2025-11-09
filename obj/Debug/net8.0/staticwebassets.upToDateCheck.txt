@@ -1,0 +1,36 @@
+wwwroot\admin.html
+wwwroot\admin-receipts.js
+wwwroot\admin-subscriptions.js
+wwwroot\admin-symbols.js
+wwwroot\admin-usersadd.js
+wwwroot\admin-usersdelete.js
+wwwroot\admin-usersedit.js
+wwwroot\admin-userslist.js
+wwwroot\common.js
+wwwroot\fonts\Vazirmatn-Black.woff2
+wwwroot\fonts\Vazirmatn-Bold.woff2
+wwwroot\fonts\Vazirmatn-ExtraBold.woff2
+wwwroot\fonts\Vazirmatn-ExtraLight.woff2
+wwwroot\fonts\Vazirmatn-Light.woff2
+wwwroot\fonts\Vazirmatn-Medium.woff2
+wwwroot\fonts\Vazirmatn-Regular.woff2
+wwwroot\fonts\Vazirmatn-SemiBold.woff2
+wwwroot\fonts\Vazirmatn-Thin.woff2
+wwwroot\images\favicon.png
+wwwroot\images\Logo.png
+wwwroot\images\LogoWhite.png
+wwwroot\login.html
+wwwroot\receipts\01.txt
+wwwroot\receipts\16b870bd-040c-4931-8883-76ad085805fd_3X4 New_restored.jpeg
+wwwroot\receipts\28d18deb-45a9-4a41-b47d-097960988a38_3X4 New_restored.jpeg
+wwwroot\receipts\3d14d1ff-b20b-435c-a44f-8ed127b67e99_3X4 New_restored.jpeg
+wwwroot\receipts\536bdd6d-7363-4048-82b1-cde7fb543b93_3X4 New_restored.jpeg
+wwwroot\receipts\6f90e156-5fe8-4714-a601-046ffe8e8c34_3X4 New_restored.jpeg
+wwwroot\signup.html
+wwwroot\signup.js
+wwwroot\style.css
+wwwroot\user.html
+wwwroot\user-analysis.js
+wwwroot\user-profile.js
+wwwroot\user-receipt-upload.js
+wwwroot\user-subscriptions.js

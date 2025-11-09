@@ -1,0 +1,169 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\admin-receipts.js",
+      "PackagePath": "staticwebassets\\admin-receipts.js"
+    },
+    {
+      "Id": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\admin-subscriptions.js",
+      "PackagePath": "staticwebassets\\admin-subscriptions.js"
+    },
+    {
+      "Id": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\admin-symbols.js",
+      "PackagePath": "staticwebassets\\admin-symbols.js"
+    },
+    {
+      "Id": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\admin-usersadd.js",
+      "PackagePath": "staticwebassets\\admin-usersadd.js"
+    },
+    {
+      "Id": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\admin-usersdelete.js",
+      "PackagePath": "staticwebassets\\admin-usersdelete.js"
+    },
+    {
+      "Id": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\admin-usersedit.js",
+      "PackagePath": "staticwebassets\\admin-usersedit.js"
+    },
+    {
+      "Id": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\admin-userslist.js",
+      "PackagePath": "staticwebassets\\admin-userslist.js"
+    },
+    {
+      "Id": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\admin.html",
+      "PackagePath": "staticwebassets\\admin.html"
+    },
+    {
+      "Id": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\common.js",
+      "PackagePath": "staticwebassets\\common.js"
+    },
+    {
+      "Id": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\fonts\\Vazirmatn-Black.woff2",
+      "PackagePath": "staticwebassets\\fonts\\Vazirmatn-Black.woff2"
+    },
+    {
+      "Id": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\fonts\\Vazirmatn-Bold.woff2",
+      "PackagePath": "staticwebassets\\fonts\\Vazirmatn-Bold.woff2"
+    },
+    {
+      "Id": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\fonts\\Vazirmatn-ExtraBold.woff2",
+      "PackagePath": "staticwebassets\\fonts\\Vazirmatn-ExtraBold.woff2"
+    },
+    {
+      "Id": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\fonts\\Vazirmatn-ExtraLight.woff2",
+      "PackagePath": "staticwebassets\\fonts\\Vazirmatn-ExtraLight.woff2"
+    },
+    {
+      "Id": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\fonts\\Vazirmatn-Light.woff2",
+      "PackagePath": "staticwebassets\\fonts\\Vazirmatn-Light.woff2"
+    },
+    {
+      "Id": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\fonts\\Vazirmatn-Medium.woff2",
+      "PackagePath": "staticwebassets\\fonts\\Vazirmatn-Medium.woff2"
+    },
+    {
+      "Id": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\fonts\\Vazirmatn-Regular.woff2",
+      "PackagePath": "staticwebassets\\fonts\\Vazirmatn-Regular.woff2"
+    },
+    {
+      "Id": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\fonts\\Vazirmatn-SemiBold.woff2",
+      "PackagePath": "staticwebassets\\fonts\\Vazirmatn-SemiBold.woff2"
+    },
+    {
+      "Id": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\fonts\\Vazirmatn-Thin.woff2",
+      "PackagePath": "staticwebassets\\fonts\\Vazirmatn-Thin.woff2"
+    },
+    {
+      "Id": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\images\\Logo.png",
+      "PackagePath": "staticwebassets\\images\\Logo.png"
+    },
+    {
+      "Id": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\images\\LogoWhite.png",
+      "PackagePath": "staticwebassets\\images\\LogoWhite.png"
+    },
+    {
+      "Id": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\images\\favicon.png",
+      "PackagePath": "staticwebassets\\images\\favicon.png"
+    },
+    {
+      "Id": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\login.html",
+      "PackagePath": "staticwebassets\\login.html"
+    },
+    {
+      "Id": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\receipts\\01.txt",
+      "PackagePath": "staticwebassets\\receipts\\01.txt"
+    },
+    {
+      "Id": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\receipts\\16b870bd-040c-4931-8883-76ad085805fd_3X4 New_restored.jpeg",
+      "PackagePath": "staticwebassets\\receipts\\16b870bd-040c-4931-8883-76ad085805fd_3X4 New_restored.jpeg"
+    },
+    {
+      "Id": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\receipts\\28d18deb-45a9-4a41-b47d-097960988a38_3X4 New_restored.jpeg",
+      "PackagePath": "staticwebassets\\receipts\\28d18deb-45a9-4a41-b47d-097960988a38_3X4 New_restored.jpeg"
+    },
+    {
+      "Id": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\receipts\\3d14d1ff-b20b-435c-a44f-8ed127b67e99_3X4 New_restored.jpeg",
+      "PackagePath": "staticwebassets\\receipts\\3d14d1ff-b20b-435c-a44f-8ed127b67e99_3X4 New_restored.jpeg"
+    },
+    {
+      "Id": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\receipts\\536bdd6d-7363-4048-82b1-cde7fb543b93_3X4 New_restored.jpeg",
+      "PackagePath": "staticwebassets\\receipts\\536bdd6d-7363-4048-82b1-cde7fb543b93_3X4 New_restored.jpeg"
+    },
+    {
+      "Id": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\receipts\\6f90e156-5fe8-4714-a601-046ffe8e8c34_3X4 New_restored.jpeg",
+      "PackagePath": "staticwebassets\\receipts\\6f90e156-5fe8-4714-a601-046ffe8e8c34_3X4 New_restored.jpeg"
+    },
+    {
+      "Id": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\signup.html",
+      "PackagePath": "staticwebassets\\signup.html"
+    },
+    {
+      "Id": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\signup.js",
+      "PackagePath": "staticwebassets\\signup.js"
+    },
+    {
+      "Id": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\style.css",
+      "PackagePath": "staticwebassets\\style.css"
+    },
+    {
+      "Id": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\user-analysis.js",
+      "PackagePath": "staticwebassets\\user-analysis.js"
+    },
+    {
+      "Id": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\user-profile.js",
+      "PackagePath": "staticwebassets\\user-profile.js"
+    },
+    {
+      "Id": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\user-receipt-upload.js",
+      "PackagePath": "staticwebassets\\user-receipt-upload.js"
+    },
+    {
+      "Id": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\user-subscriptions.js",
+      "PackagePath": "staticwebassets\\user-subscriptions.js"
+    },
+    {
+      "Id": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\user.html",
+      "PackagePath": "staticwebassets\\user.html"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.DigitalCurrencyAnalyzerV3.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.DigitalCurrencyAnalyzerV3.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.DigitalCurrencyAnalyzerV3.props",
+      "PackagePath": "build\\DigitalCurrencyAnalyzerV3.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.DigitalCurrencyAnalyzerV3.props",
+      "PackagePath": "buildMultiTargeting\\DigitalCurrencyAnalyzerV3.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.DigitalCurrencyAnalyzerV3.props",
+      "PackagePath": "buildTransitive\\DigitalCurrencyAnalyzerV3.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

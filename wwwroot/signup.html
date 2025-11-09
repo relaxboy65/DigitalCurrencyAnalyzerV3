@@ -1,0 +1,186 @@
+﻿<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>ثبت‌نام</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .signup-container {
+            display: flex;
+            height: 100vh;
+        }
+
+        .signup-left {
+            flex: 1;
+            background: var(--color-primary);
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px;
+        }
+
+            .signup-left h2 {
+                font-size: 24px;
+                margin-bottom: 20px;
+            }
+
+        .signup-right {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: var(--color-light);
+        }
+
+        .signup-form {
+            width: 100%;
+            max-width: 420px;
+        }
+
+        .password-rules {
+            font-size: 12px;
+            color: #666;
+            margin-top: 5px;
+        }
+
+        .logo-auth {
+            width: 250px;
+            margin-bottom: 20px;
+        }
+
+        .field-error {
+            color: #c0392b;
+            font-size: 12px;
+            margin-top: 6px;
+            display: none;
+        }
+
+        .form-group input.error {
+            border-color: #c0392b;
+            box-shadow: 0 0 0 2px rgba(192,57,43,0.15);
+        }
+
+        #qrImage {
+            margin-top: 20px;
+            max-width: 200px;
+            display: none;
+        }
+
+        #verify2fa-section {
+            margin-top: 20px;
+            display: none;
+        }
+
+        .msg {
+            margin-top: 15px;
+        }
+
+            .msg.success {
+                color: green;
+            }
+
+            .msg.error {
+                color: #c0392b;
+            }
+    </style>
+</head>
+<body>
+    <div class="signup-container">
+        <!-- سمت چپ -->
+        <div class="signup-left">
+            <img src="/images/LogoWhite.png" alt="لوگو" class="logo-auth">
+            <h2>سلام! لطفاً ثبت‌نام کنید</h2>
+            <p>
+                اگر قبلاً عضو هستید،
+                <a href="login.html" style="color:#fff; text-decoration:underline;">وارد شوید</a>
+            </p>
+        </div>
+
+        <!-- سمت راست -->
+        <div class="signup-right">
+            <div class="form-box signup-form">
+                <h3>فرم ثبت‌نام</h3>
+
+                <div class="form-group">
+                    <label>نام</label>
+                    <input id="firstName" required>
+                    <div id="err-firstName" class="field-error"></div>
+                </div>
+
+                <div class="form-group">
+                    <label>نام خانوادگی</label>
+                    <input id="lastName" required>
+                    <div id="err-lastName" class="field-error"></div>
+                </div>
+
+                <div class="form-group">
+                    <label>ایمیل</label>
+                    <input type="email" id="email" required>
+                    <div id="err-email" class="field-error"></div>
+                </div>
+
+                <div class="form-group">
+                    <label>شماره همراه</label>
+                    <input type="tel" id="mobile" required placeholder="مثال: 09123456789">
+                    <div id="err-mobile" class="field-error"></div>
+                </div>
+
+                <div class="form-group">
+                    <label>نام کاربری</label>
+                    <input id="username" required>
+                    <div id="err-username" class="field-error"></div>
+                </div>
+
+                <div class="form-group">
+                    <label>رمز عبور</label>
+                    <input type="password" id="password" required>
+                    <div class="password-rules">
+                        - حداقل ۸ کاراکتر<br>
+                        - شامل حروف بزرگ و کوچک<br>
+                        - شامل حداقل یک عدد
+                    </div>
+                    <div id="err-password" class="field-error"></div>
+                </div>
+
+                <!-- دکمه ثبت‌نام -->
+                <button type="button" class="btn-add" onclick="registerUser(event)">ثبت‌نام</button>
+                <div id="formMsg" class="msg"></div>
+
+                <!-- QR Code -->
+                <div id="qrSection" style="display:none;">
+                    <h3>احراز هویت دومرحله‌ای</h3>
+                    <p>
+                        برای فعال‌سازی ورود دومرحله‌ای، ابتدا برنامه‌ی
+                        <strong>Google Authenticator</strong> یا <strong>Microsoft Authenticator</strong>
+                        را روی موبایل خود نصب کنید (از Google Play یا App Store).
+                    </p>
+                    <p>
+                        سپس با استفاده از برنامه، کد QR زیر را اسکن کنید یا کد دستی را وارد نمایید.
+                    </p>
+                    <img id="qrImage" alt="QR Code">
+                    <p>کد دستی: <span id="manualCode"></span></p>
+                    <p style="font-size:13px; color:#555;">
+                        پس از افزودن حساب در برنامه، یک کد ۶ رقمی تولید می‌شود که باید در مرحله بعد وارد کنید.
+                    </p>
+                </div>
+
+                <!-- بخش تأیید ۲FA -->
+                <div id="verify2fa-section">
+                    <label>کد ۶ رقمی Authenticator:</label>
+                    <input type="text" id="otp" maxlength="6" placeholder="مثال: 123456">
+                    <button type="button" onclick="verify2FA()">تأیید</button>
+                    <p style="font-size:13px; color:#555; margin-top:8px;">
+                        این کد هر ۳۰ ثانیه تغییر می‌کند. همیشه آخرین کد نمایش داده‌شده در برنامه را وارد کنید.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="signup.js"></script>
+</body>
+</html>

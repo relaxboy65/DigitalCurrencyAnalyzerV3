@@ -1,0 +1,147 @@
+﻿<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>پنل کاربر</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/png" href="/images/favicon.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="layout">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <button class="collapse-btn" onclick="toggleSidebar()">☰ <span class="label">منو</span></button>
+
+            <ul class="active">
+                <li>
+                    <button onclick="showHome()">
+                        <span class="icon">🏠</span>
+                        <span class="label">خانه</span>
+                    </button>
+                </li>
+            </ul>
+            <h3 onclick="toggleMenu(this)">
+                <span class="icon">💰</span>
+                <span class="label">ارز دیجیتال</span>
+            </h3>
+            <ul>
+                <li>
+                    <button onclick="renderAnalysisForm()">
+                        <span class="icon">📊</span>
+                        <span class="label">تحلیل ارز</span>
+                    </button>
+                </li>
+            </ul>
+            <h3 onclick="toggleMenu(this)">
+                <span class="icon">👤</span>
+                <span class="label">پروفایل</span>
+            </h3>
+            <ul>
+                <li>
+                    <button onclick="loadUserProfile()">
+                        <span class="icon">👤</span>
+                        <span class="label">پروفایل من</span>
+                    </button>
+                </li>
+            </ul>
+
+            <h3 onclick="toggleMenu(this)">
+                <span class="icon">📜</span>
+                <span class="label">اشتراک</span>
+            </h3>
+            <ul>
+                <li>
+                    <button onclick="loadSubscriptionHistory()">
+                        <span class="icon">📜</span>
+                        <span class="label">تاریخچه اشتراک</span>
+                    </button>
+                </li>
+                <li>
+                    <button onclick="loadUserReceipts()">
+                        <span class="icon">📤</span>
+                        <span class="label">ارسال فیش تمدید</span>
+                    </button>
+                </li>
+            </ul>
+
+            <button class="logout-btn" onclick="logout()">
+                <span class="icon">⏻</span>
+                <span class="label">خروج</span>
+            </button>
+        </aside>
+
+
+        <!-- Main content -->
+        <main class="container">
+            <div class="topbar">
+                <div class="right"><span id="userInfo">👤 نام و نام خانوادگی</span></div>
+                <div class="center"><span id="subscriptionInfo">📅 اشتراک فعال</span></div>
+                <div class="left"><span id="clock">🕒 تاریخ و ساعت</span></div>
+            </div>
+
+            <div id="contentArea">
+                <div class="content-wrap" id="contentWrap">
+                    <img src="/images/Logo.png" alt="لوگو" class="logo-bg">
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="common.js"></script>
+    <script src="user-subscriptions.js"></script>
+    <script src="user-profile.js"></script>
+    <script src="user-receipt-upload.js"></script>
+    <script src="user-analysis.js"></script>
+
+
+    <script>
+        function toggleSidebar() {
+            const sidebar = document.getElementById("sidebar");
+            const layout = document.querySelector(".layout");
+
+            sidebar.classList.toggle("collapsed");
+            layout.classList.toggle("sidebar-collapsed");
+        }
+        function toggleMenu(headerEl) {
+            const list = headerEl.nextElementSibling;
+            if (list) list.classList.toggle("active");
+        }
+        function showHome() {
+            clearContent();
+            document.getElementById("contentWrap").innerHTML =
+                '<div class="home"><img src="/images/Logo.png" alt="لوگو" class="logo-bg"></div>';
+        }
+        function clearContent() {
+            document.getElementById("contentWrap").innerHTML = "";
+        }
+        function loadSection(file) {
+            clearContent();
+            fetch(file)
+                .then(res => res.text())
+                .then(html => {
+                    const wrap = document.getElementById("contentWrap");
+                    wrap.innerHTML = html;
+                    wrap.querySelectorAll("script").forEach(oldScript => {
+                        const newScript = document.createElement("script");
+                        if (oldScript.src) newScript.src = oldScript.src;
+                        else newScript.textContent = oldScript.textContent;
+                        document.body.appendChild(newScript);
+                    });
+                })
+                .catch(err => {
+                    document.getElementById("contentWrap").innerHTML = "<p>❌ خطا در بارگذاری بخش</p>";
+                    console.error("Load section error:", err);
+                });
+        }
+    </script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            if (typeof loadSubscriptionStatus === "function") {
+                loadSubscriptionStatus();
+            }
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,390 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|d:\\cryptoanalyzer\\digitalcurrencyanalyzerv3\\wwwroot\\user-analysis.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|solutionrelative:wwwroot\\user-analysis.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|d:\\cryptoanalyzer\\digitalcurrencyanalyzerv3\\wwwroot\\user-receipt-upload.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|solutionrelative:wwwroot\\user-receipt-upload.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|d:\\cryptoanalyzer\\digitalcurrencyanalyzerv3\\endpoints\\usersubscriptionendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|solutionrelative:endpoints\\usersubscriptionendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|d:\\cryptoanalyzer\\digitalcurrencyanalyzerv3\\wwwroot\\common.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|solutionrelative:wwwroot\\common.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|d:\\cryptoanalyzer\\digitalcurrencyanalyzerv3\\endpoints\\userauthendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|solutionrelative:endpoints\\userauthendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|d:\\cryptoanalyzer\\digitalcurrencyanalyzerv3\\wwwroot\\login.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|solutionrelative:wwwroot\\login.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|d:\\cryptoanalyzer\\digitalcurrencyanalyzerv3\\wwwroot\\user-profile.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|solutionrelative:wwwroot\\user-profile.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|d:\\cryptoanalyzer\\digitalcurrencyanalyzerv3\\endpoints\\adminsubscriptionendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|solutionrelative:endpoints\\adminsubscriptionendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|d:\\cryptoanalyzer\\digitalcurrencyanalyzerv3\\wwwroot\\user.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|solutionrelative:wwwroot\\user.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|d:\\cryptoanalyzer\\digitalcurrencyanalyzerv3\\wwwroot\\admin.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|solutionrelative:wwwroot\\admin.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|d:\\cryptoanalyzer\\digitalcurrencyanalyzerv3\\wwwroot\\admin-subscriptions.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|solutionrelative:wwwroot\\admin-subscriptions.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|d:\\cryptoanalyzer\\digitalcurrencyanalyzerv3\\wwwroot\\admin-usersedit.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|solutionrelative:wwwroot\\admin-usersedit.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|d:\\cryptoanalyzer\\digitalcurrencyanalyzerv3\\endpoints\\adminendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|solutionrelative:endpoints\\adminendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|d:\\cryptoanalyzer\\digitalcurrencyanalyzerv3\\wwwroot\\admin-usersadd.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|solutionrelative:wwwroot\\admin-usersadd.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|d:\\cryptoanalyzer\\digitalcurrencyanalyzerv3\\wwwroot\\admin-receipts.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|solutionrelative:wwwroot\\admin-receipts.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|d:\\cryptoanalyzer\\digitalcurrencyanalyzerv3\\services\\timeframeanalyzer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|solutionrelative:services\\timeframeanalyzer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|d:\\cryptoanalyzer\\digitalcurrencyanalyzerv3\\endpoints\\analyzerendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|solutionrelative:endpoints\\analyzerendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|d:\\cryptoanalyzer\\digitalcurrencyanalyzerv3\\wwwroot\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|solutionrelative:wwwroot\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|d:\\cryptoanalyzer\\digitalcurrencyanalyzerv3\\services\\twelvedataclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|solutionrelative:services\\twelvedataclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|d:\\cryptoanalyzer\\digitalcurrencyanalyzerv3\\services\\analyzerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|solutionrelative:services\\analyzerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|d:\\cryptoanalyzer\\digitalcurrencyanalyzerv3\\endpoints\\currencyendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|solutionrelative:endpoints\\currencyendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|d:\\cryptoanalyzer\\digitalcurrencyanalyzerv3\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|d:\\cryptoanalyzer\\digitalcurrencyanalyzerv3\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{85998902-01AB-4D8D-8B00-7F59292B1B7B}|DigitalCurrencyAnalyzerV3.csproj|solutionrelative:dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "user-receipt-upload.js",
+              "DocumentMoniker": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\user-receipt-upload.js",
+              "RelativeDocumentMoniker": "wwwroot\\user-receipt-upload.js",
+              "ToolTip": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\user-receipt-upload.js",
+              "RelativeToolTip": "wwwroot\\user-receipt-upload.js",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAqwJAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-09T04:12:05.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "login.html",
+              "DocumentMoniker": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\login.html",
+              "RelativeDocumentMoniker": "wwwroot\\login.html",
+              "ToolTip": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\login.html",
+              "RelativeToolTip": "wwwroot\\login.html",
+              "ViewState": "AgIAALwAAAAAAAAAAAAYwNIAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-11-08T12:05:46.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "user-profile.js",
+              "DocumentMoniker": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\user-profile.js",
+              "RelativeDocumentMoniker": "wwwroot\\user-profile.js",
+              "ToolTip": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\user-profile.js",
+              "RelativeToolTip": "wwwroot\\user-profile.js",
+              "ViewState": "AgIAADwAAAAAAAAAAAD4v1EAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-08T10:24:34.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "common.js",
+              "DocumentMoniker": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\common.js",
+              "RelativeDocumentMoniker": "wwwroot\\common.js",
+              "ToolTip": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\common.js",
+              "RelativeToolTip": "wwwroot\\common.js",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-08T10:21:29.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "admin.html",
+              "DocumentMoniker": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\admin.html",
+              "RelativeDocumentMoniker": "wwwroot\\admin.html",
+              "ToolTip": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\admin.html",
+              "RelativeToolTip": "wwwroot\\admin.html",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAEwHQAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-11-08T10:21:07.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "admin-usersedit.js",
+              "DocumentMoniker": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\admin-usersedit.js",
+              "RelativeDocumentMoniker": "wwwroot\\admin-usersedit.js",
+              "ToolTip": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\admin-usersedit.js",
+              "RelativeToolTip": "wwwroot\\admin-usersedit.js",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAewGcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-08T10:20:48.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "admin-usersadd.js",
+              "DocumentMoniker": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\admin-usersadd.js",
+              "RelativeDocumentMoniker": "wwwroot\\admin-usersadd.js",
+              "ToolTip": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\admin-usersadd.js",
+              "RelativeToolTip": "wwwroot\\admin-usersadd.js",
+              "ViewState": "AgIAACUAAAAAAAAAAAAewEYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-08T10:20:33.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "admin-subscriptions.js",
+              "DocumentMoniker": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\admin-subscriptions.js",
+              "RelativeDocumentMoniker": "wwwroot\\admin-subscriptions.js",
+              "ToolTip": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\admin-subscriptions.js",
+              "RelativeToolTip": "wwwroot\\admin-subscriptions.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-08T10:20:30.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "admin-receipts.js",
+              "DocumentMoniker": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\admin-receipts.js",
+              "RelativeDocumentMoniker": "wwwroot\\admin-receipts.js",
+              "ToolTip": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\admin-receipts.js",
+              "RelativeToolTip": "wwwroot\\admin-receipts.js",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAAAH4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-08T10:20:25.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserSubscriptionEndpoints.cs",
+              "DocumentMoniker": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\Endpoints\\UserSubscriptionEndpoints.cs",
+              "RelativeDocumentMoniker": "Endpoints\\UserSubscriptionEndpoints.cs",
+              "ToolTip": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\Endpoints\\UserSubscriptionEndpoints.cs",
+              "RelativeToolTip": "Endpoints\\UserSubscriptionEndpoints.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAEwEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T11:34:05.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "user-analysis.js",
+              "DocumentMoniker": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\user-analysis.js",
+              "RelativeDocumentMoniker": "wwwroot\\user-analysis.js",
+              "ToolTip": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\user-analysis.js",
+              "RelativeToolTip": "wwwroot\\user-analysis.js",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAAAMUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-05T11:53:11.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserAuthEndpoints.cs",
+              "DocumentMoniker": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\Endpoints\\UserAuthEndpoints.cs",
+              "RelativeDocumentMoniker": "Endpoints\\UserAuthEndpoints.cs",
+              "ToolTip": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\Endpoints\\UserAuthEndpoints.cs",
+              "RelativeToolTip": "Endpoints\\UserAuthEndpoints.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAASwB8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T04:07:35.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AdminEndpoints.cs",
+              "DocumentMoniker": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\Endpoints\\AdminEndpoints.cs",
+              "RelativeDocumentMoniker": "Endpoints\\AdminEndpoints.cs",
+              "ToolTip": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\Endpoints\\AdminEndpoints.cs",
+              "RelativeToolTip": "Endpoints\\AdminEndpoints.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAhwDMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T10:21:13.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdminSubscriptionEndpoints.cs",
+              "DocumentMoniker": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\Endpoints\\AdminSubscriptionEndpoints.cs",
+              "RelativeDocumentMoniker": "Endpoints\\AdminSubscriptionEndpoints.cs",
+              "ToolTip": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\Endpoints\\AdminSubscriptionEndpoints.cs",
+              "RelativeToolTip": "Endpoints\\AdminSubscriptionEndpoints.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAhwHIAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T10:21:22.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "user.html",
+              "DocumentMoniker": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\user.html",
+              "RelativeDocumentMoniker": "wwwroot\\user.html",
+              "ToolTip": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\user.html",
+              "RelativeToolTip": "wwwroot\\user.html",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADYAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-11-08T10:30:49.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CurrencyEndpoints.cs",
+              "DocumentMoniker": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\Endpoints\\CurrencyEndpoints.cs",
+              "RelativeDocumentMoniker": "Endpoints\\CurrencyEndpoints.cs",
+              "ToolTip": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\Endpoints\\CurrencyEndpoints.cs",
+              "RelativeToolTip": "Endpoints\\CurrencyEndpoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T07:38:32.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "style.css",
+              "DocumentMoniker": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\style.css",
+              "RelativeDocumentMoniker": "wwwroot\\style.css",
+              "ToolTip": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\wwwroot\\style.css",
+              "RelativeToolTip": "wwwroot\\style.css",
+              "ViewState": "AgIAAK0BAAAAAAAAAAAowMABAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-08T06:00:28.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TwelveDataClient.cs",
+              "DocumentMoniker": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\Services\\TwelveDataClient.cs",
+              "RelativeDocumentMoniker": "Services\\TwelveDataClient.cs",
+              "ToolTip": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\Services\\TwelveDataClient.cs",
+              "RelativeToolTip": "Services\\TwelveDataClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T05:46:59.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TimeframeAnalyzer.cs",
+              "DocumentMoniker": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\Services\\TimeframeAnalyzer.cs",
+              "RelativeDocumentMoniker": "Services\\TimeframeAnalyzer.cs",
+              "ToolTip": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\Services\\TimeframeAnalyzer.cs",
+              "RelativeToolTip": "Services\\TimeframeAnalyzer.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAEwDAAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T11:45:57.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AnalyzerEndpoints.cs",
+              "DocumentMoniker": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\Endpoints\\AnalyzerEndpoints.cs",
+              "RelativeDocumentMoniker": "Endpoints\\AnalyzerEndpoints.cs",
+              "ToolTip": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\Endpoints\\AnalyzerEndpoints.cs",
+              "RelativeToolTip": "Endpoints\\AnalyzerEndpoints.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAgwE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T11:45:45.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-08T08:17:42.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\Dockerfile",
+              "RelativeDocumentMoniker": "Dockerfile",
+              "ToolTip": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\Dockerfile",
+              "RelativeToolTip": "Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-08T06:24:37.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AnalyzerService.cs",
+              "DocumentMoniker": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\Services\\AnalyzerService.cs",
+              "RelativeDocumentMoniker": "Services\\AnalyzerService.cs",
+              "ToolTip": "D:\\CryptoAnalyzer\\DigitalCurrencyAnalyzerV3\\Services\\AnalyzerService.cs",
+              "RelativeToolTip": "Services\\AnalyzerService.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAvwEsAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T10:54:33.306Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

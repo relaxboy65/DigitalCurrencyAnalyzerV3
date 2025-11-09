@@ -1,0 +1,2958 @@
+{
+  "Version": 1,
+  "ManifestType": "Build",
+  "Endpoints": [
+    {
+      "Route": "admin-receipts.js",
+      "AssetFile": "admin-receipts.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4961"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"6qAwUvNXhn1rW8iLBJAulrCuGrMlfa0CFRV4VI1BTMU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 05 Nov 2025 04:56:30 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-6qAwUvNXhn1rW8iLBJAulrCuGrMlfa0CFRV4VI1BTMU="
+        }
+      ]
+    },
+    {
+      "Route": "admin-receipts.q0tcvhmvvl.js",
+      "AssetFile": "admin-receipts.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4961"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"6qAwUvNXhn1rW8iLBJAulrCuGrMlfa0CFRV4VI1BTMU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 05 Nov 2025 04:56:30 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "q0tcvhmvvl"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-6qAwUvNXhn1rW8iLBJAulrCuGrMlfa0CFRV4VI1BTMU="
+        },
+        {
+          "Name": "label",
+          "Value": "admin-receipts.js"
+        }
+      ]
+    },
+    {
+      "Route": "admin-subscriptions.1fsg7l2inx.js",
+      "AssetFile": "admin-subscriptions.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2535"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"3W5IdIBjA1VJ0/04qho6Jf6TcZf0GcuEuWgeZsMTdz8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 05 Nov 2025 05:46:47 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "1fsg7l2inx"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-3W5IdIBjA1VJ0/04qho6Jf6TcZf0GcuEuWgeZsMTdz8="
+        },
+        {
+          "Name": "label",
+          "Value": "admin-subscriptions.js"
+        }
+      ]
+    },
+    {
+      "Route": "admin-subscriptions.js",
+      "AssetFile": "admin-subscriptions.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2535"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"3W5IdIBjA1VJ0/04qho6Jf6TcZf0GcuEuWgeZsMTdz8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 05 Nov 2025 05:46:47 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-3W5IdIBjA1VJ0/04qho6Jf6TcZf0GcuEuWgeZsMTdz8="
+        }
+      ]
+    },
+    {
+      "Route": "admin-symbols.js",
+      "AssetFile": "admin-symbols.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3612"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"G6kBiwG6St62DdUs11JTaRCrKfmKbihxImsrGMdMsLo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 27 Oct 2025 11:42:31 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-G6kBiwG6St62DdUs11JTaRCrKfmKbihxImsrGMdMsLo="
+        }
+      ]
+    },
+    {
+      "Route": "admin-symbols.tmjq5rc19s.js",
+      "AssetFile": "admin-symbols.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3612"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"G6kBiwG6St62DdUs11JTaRCrKfmKbihxImsrGMdMsLo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 27 Oct 2025 11:42:31 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "tmjq5rc19s"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-G6kBiwG6St62DdUs11JTaRCrKfmKbihxImsrGMdMsLo="
+        },
+        {
+          "Name": "label",
+          "Value": "admin-symbols.js"
+        }
+      ]
+    },
+    {
+      "Route": "admin-usersadd.js",
+      "AssetFile": "admin-usersadd.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5683"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"k+RljS81FJUP9s0vnCHfWdtuVlmwZgJ22Xz6s1CSdjI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 05 Nov 2025 06:13:57 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-k+RljS81FJUP9s0vnCHfWdtuVlmwZgJ22Xz6s1CSdjI="
+        }
+      ]
+    },
+    {
+      "Route": "admin-usersadd.jwggvj064z.js",
+      "AssetFile": "admin-usersadd.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5683"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"k+RljS81FJUP9s0vnCHfWdtuVlmwZgJ22Xz6s1CSdjI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 05 Nov 2025 06:13:57 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jwggvj064z"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-k+RljS81FJUP9s0vnCHfWdtuVlmwZgJ22Xz6s1CSdjI="
+        },
+        {
+          "Name": "label",
+          "Value": "admin-usersadd.js"
+        }
+      ]
+    },
+    {
+      "Route": "admin-usersdelete.ayox4qa33t.js",
+      "AssetFile": "admin-usersdelete.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "690"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kohr4+H4kSM93QhEP6KlK8cl1rp9DsBtGRPODfw0zqs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 05 Nov 2025 06:13:57 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ayox4qa33t"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-kohr4+H4kSM93QhEP6KlK8cl1rp9DsBtGRPODfw0zqs="
+        },
+        {
+          "Name": "label",
+          "Value": "admin-usersdelete.js"
+        }
+      ]
+    },
+    {
+      "Route": "admin-usersdelete.js",
+      "AssetFile": "admin-usersdelete.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "690"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kohr4+H4kSM93QhEP6KlK8cl1rp9DsBtGRPODfw0zqs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 05 Nov 2025 06:13:57 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-kohr4+H4kSM93QhEP6KlK8cl1rp9DsBtGRPODfw0zqs="
+        }
+      ]
+    },
+    {
+      "Route": "admin-usersedit.js",
+      "AssetFile": "admin-usersedit.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4497"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"eOZp00emPykzRZRyEhNC5nj5Ai/TMM19tQhnc3fPdYg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 05 Nov 2025 06:13:56 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-eOZp00emPykzRZRyEhNC5nj5Ai/TMM19tQhnc3fPdYg="
+        }
+      ]
+    },
+    {
+      "Route": "admin-usersedit.k579a8vsot.js",
+      "AssetFile": "admin-usersedit.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4497"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"eOZp00emPykzRZRyEhNC5nj5Ai/TMM19tQhnc3fPdYg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 05 Nov 2025 06:13:56 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "k579a8vsot"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-eOZp00emPykzRZRyEhNC5nj5Ai/TMM19tQhnc3fPdYg="
+        },
+        {
+          "Name": "label",
+          "Value": "admin-usersedit.js"
+        }
+      ]
+    },
+    {
+      "Route": "admin-userslist.a4lyl1fryn.js",
+      "AssetFile": "admin-userslist.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1966"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"aihugIDHtDwQpt6kRxgnmJLSslEvpI1hokKFiA5Y/aw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 05 Nov 2025 06:13:56 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "a4lyl1fryn"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-aihugIDHtDwQpt6kRxgnmJLSslEvpI1hokKFiA5Y/aw="
+        },
+        {
+          "Name": "label",
+          "Value": "admin-userslist.js"
+        }
+      ]
+    },
+    {
+      "Route": "admin-userslist.js",
+      "AssetFile": "admin-userslist.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1966"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"aihugIDHtDwQpt6kRxgnmJLSslEvpI1hokKFiA5Y/aw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 05 Nov 2025 06:13:56 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-aihugIDHtDwQpt6kRxgnmJLSslEvpI1hokKFiA5Y/aw="
+        }
+      ]
+    },
+    {
+      "Route": "admin.dw8qbmiosz.html",
+      "AssetFile": "admin.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "8417"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jdIjRV8LXWYEIssmM8ecuZ2t6EP6wEdVeCHIRiHN9I4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 05 Nov 2025 06:13:57 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "dw8qbmiosz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-jdIjRV8LXWYEIssmM8ecuZ2t6EP6wEdVeCHIRiHN9I4="
+        },
+        {
+          "Name": "label",
+          "Value": "admin.html"
+        }
+      ]
+    },
+    {
+      "Route": "admin.html",
+      "AssetFile": "admin.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "8417"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jdIjRV8LXWYEIssmM8ecuZ2t6EP6wEdVeCHIRiHN9I4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 05 Nov 2025 06:13:57 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-jdIjRV8LXWYEIssmM8ecuZ2t6EP6wEdVeCHIRiHN9I4="
+        }
+      ]
+    },
+    {
+      "Route": "common.js",
+      "AssetFile": "common.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3923"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"H8mhiS91nqy1L6HJyCreYI9sAm8NgV2XGSKd4BDFsOs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 09 Nov 2025 04:10:39 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-H8mhiS91nqy1L6HJyCreYI9sAm8NgV2XGSKd4BDFsOs="
+        }
+      ]
+    },
+    {
+      "Route": "common.t5houf93m5.js",
+      "AssetFile": "common.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3923"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"H8mhiS91nqy1L6HJyCreYI9sAm8NgV2XGSKd4BDFsOs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 09 Nov 2025 04:10:39 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "t5houf93m5"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-H8mhiS91nqy1L6HJyCreYI9sAm8NgV2XGSKd4BDFsOs="
+        },
+        {
+          "Name": "label",
+          "Value": "common.js"
+        }
+      ]
+    },
+    {
+      "Route": "fonts/Vazirmatn-Black.uul59tmzsz.woff2",
+      "AssetFile": "fonts/Vazirmatn-Black.woff2",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "50568"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "font/woff2"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"5loFUj5sCkNCZZE4BXRuvm7UivhD5hJqk20G9p19R60=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 22 Jun 2022 15:33:51 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "uul59tmzsz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-5loFUj5sCkNCZZE4BXRuvm7UivhD5hJqk20G9p19R60="
+        },
+        {
+          "Name": "label",
+          "Value": "fonts/Vazirmatn-Black.woff2"
+        }
+      ]
+    },
+    {
+      "Route": "fonts/Vazirmatn-Black.woff2",
+      "AssetFile": "fonts/Vazirmatn-Black.woff2",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "50568"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "font/woff2"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"5loFUj5sCkNCZZE4BXRuvm7UivhD5hJqk20G9p19R60=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 22 Jun 2022 15:33:51 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-5loFUj5sCkNCZZE4BXRuvm7UivhD5hJqk20G9p19R60="
+        }
+      ]
+    },
+    {
+      "Route": "fonts/Vazirmatn-Bold.ra8umd0nbe.woff2",
+      "AssetFile": "fonts/Vazirmatn-Bold.woff2",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "51020"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "font/woff2"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"g2+ufULYP6okm8AOAJlZK+mKH6Jg0i2C8mm2CR5YVic=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 22 Jun 2022 15:33:52 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ra8umd0nbe"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-g2+ufULYP6okm8AOAJlZK+mKH6Jg0i2C8mm2CR5YVic="
+        },
+        {
+          "Name": "label",
+          "Value": "fonts/Vazirmatn-Bold.woff2"
+        }
+      ]
+    },
+    {
+      "Route": "fonts/Vazirmatn-Bold.woff2",
+      "AssetFile": "fonts/Vazirmatn-Bold.woff2",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "51020"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "font/woff2"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"g2+ufULYP6okm8AOAJlZK+mKH6Jg0i2C8mm2CR5YVic=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 22 Jun 2022 15:33:52 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-g2+ufULYP6okm8AOAJlZK+mKH6Jg0i2C8mm2CR5YVic="
+        }
+      ]
+    },
+    {
+      "Route": "fonts/Vazirmatn-ExtraBold.vtcpv7pcs9.woff2",
+      "AssetFile": "fonts/Vazirmatn-ExtraBold.woff2",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "51120"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "font/woff2"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"zWdVi7ygrTGbieOy7bipFPh/hklR16nSThQEy/O0WwI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 22 Jun 2022 15:33:52 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "vtcpv7pcs9"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-zWdVi7ygrTGbieOy7bipFPh/hklR16nSThQEy/O0WwI="
+        },
+        {
+          "Name": "label",
+          "Value": "fonts/Vazirmatn-ExtraBold.woff2"
+        }
+      ]
+    },
+    {
+      "Route": "fonts/Vazirmatn-ExtraBold.woff2",
+      "AssetFile": "fonts/Vazirmatn-ExtraBold.woff2",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "51120"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "font/woff2"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"zWdVi7ygrTGbieOy7bipFPh/hklR16nSThQEy/O0WwI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 22 Jun 2022 15:33:52 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-zWdVi7ygrTGbieOy7bipFPh/hklR16nSThQEy/O0WwI="
+        }
+      ]
+    },
+    {
+      "Route": "fonts/Vazirmatn-ExtraLight.jx0bixiiti.woff2",
+      "AssetFile": "fonts/Vazirmatn-ExtraLight.woff2",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "51268"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "font/woff2"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"d+/IvZcI2b5iiXOOZ90hQqNvjLMc+iIq1V2EShWpu+8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 22 Jun 2022 15:33:53 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jx0bixiiti"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-d+/IvZcI2b5iiXOOZ90hQqNvjLMc+iIq1V2EShWpu+8="
+        },
+        {
+          "Name": "label",
+          "Value": "fonts/Vazirmatn-ExtraLight.woff2"
+        }
+      ]
+    },
+    {
+      "Route": "fonts/Vazirmatn-ExtraLight.woff2",
+      "AssetFile": "fonts/Vazirmatn-ExtraLight.woff2",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "51268"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "font/woff2"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"d+/IvZcI2b5iiXOOZ90hQqNvjLMc+iIq1V2EShWpu+8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 22 Jun 2022 15:33:53 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-d+/IvZcI2b5iiXOOZ90hQqNvjLMc+iIq1V2EShWpu+8="
+        }
+      ]
+    },
+    {
+      "Route": "fonts/Vazirmatn-Light.lycv2clb99.woff2",
+      "AssetFile": "fonts/Vazirmatn-Light.woff2",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "51180"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "font/woff2"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"o6oQT5olZzTKZ2ngF7SiaXwwNiIeE3WOCZWgy+6pacQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 22 Jun 2022 15:34:05 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "lycv2clb99"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-o6oQT5olZzTKZ2ngF7SiaXwwNiIeE3WOCZWgy+6pacQ="
+        },
+        {
+          "Name": "label",
+          "Value": "fonts/Vazirmatn-Light.woff2"
+        }
+      ]
+    },
+    {
+      "Route": "fonts/Vazirmatn-Light.woff2",
+      "AssetFile": "fonts/Vazirmatn-Light.woff2",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "51180"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "font/woff2"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"o6oQT5olZzTKZ2ngF7SiaXwwNiIeE3WOCZWgy+6pacQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 22 Jun 2022 15:34:05 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-o6oQT5olZzTKZ2ngF7SiaXwwNiIeE3WOCZWgy+6pacQ="
+        }
+      ]
+    },
+    {
+      "Route": "fonts/Vazirmatn-Medium.5e1jzn4dk0.woff2",
+      "AssetFile": "fonts/Vazirmatn-Medium.woff2",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "51128"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "font/woff2"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MzPjEYiitijbh4DKIv1arYW8CDzO6b641NUtsYy5jUg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 22 Jun 2022 15:34:06 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5e1jzn4dk0"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-MzPjEYiitijbh4DKIv1arYW8CDzO6b641NUtsYy5jUg="
+        },
+        {
+          "Name": "label",
+          "Value": "fonts/Vazirmatn-Medium.woff2"
+        }
+      ]
+    },
+    {
+      "Route": "fonts/Vazirmatn-Medium.woff2",
+      "AssetFile": "fonts/Vazirmatn-Medium.woff2",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "51128"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "font/woff2"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MzPjEYiitijbh4DKIv1arYW8CDzO6b641NUtsYy5jUg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 22 Jun 2022 15:34:06 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-MzPjEYiitijbh4DKIv1arYW8CDzO6b641NUtsYy5jUg="
+        }
+      ]
+    },
+    {
+      "Route": "fonts/Vazirmatn-Regular.tcxtr1pwji.woff2",
+      "AssetFile": "fonts/Vazirmatn-Regular.woff2",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "50684"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "font/woff2"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"44IQEzbG6zLPsxOBwCfQLS4DVLrQj2o5XUCIvrPbPZE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 22 Jun 2022 15:34:11 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "tcxtr1pwji"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-44IQEzbG6zLPsxOBwCfQLS4DVLrQj2o5XUCIvrPbPZE="
+        },
+        {
+          "Name": "label",
+          "Value": "fonts/Vazirmatn-Regular.woff2"
+        }
+      ]
+    },
+    {
+      "Route": "fonts/Vazirmatn-Regular.woff2",
+      "AssetFile": "fonts/Vazirmatn-Regular.woff2",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "50684"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "font/woff2"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"44IQEzbG6zLPsxOBwCfQLS4DVLrQj2o5XUCIvrPbPZE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 22 Jun 2022 15:34:11 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-44IQEzbG6zLPsxOBwCfQLS4DVLrQj2o5XUCIvrPbPZE="
+        }
+      ]
+    },
+    {
+      "Route": "fonts/Vazirmatn-SemiBold.idn1qw8lhm.woff2",
+      "AssetFile": "fonts/Vazirmatn-SemiBold.woff2",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "51032"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "font/woff2"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ajmjwl6xhQPK1ZBSe5W7XUBiuImn670/AbBIjSOeBJk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 22 Jun 2022 15:34:12 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "idn1qw8lhm"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ajmjwl6xhQPK1ZBSe5W7XUBiuImn670/AbBIjSOeBJk="
+        },
+        {
+          "Name": "label",
+          "Value": "fonts/Vazirmatn-SemiBold.woff2"
+        }
+      ]
+    },
+    {
+      "Route": "fonts/Vazirmatn-SemiBold.woff2",
+      "AssetFile": "fonts/Vazirmatn-SemiBold.woff2",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "51032"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "font/woff2"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ajmjwl6xhQPK1ZBSe5W7XUBiuImn670/AbBIjSOeBJk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 22 Jun 2022 15:34:12 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ajmjwl6xhQPK1ZBSe5W7XUBiuImn670/AbBIjSOeBJk="
+        }
+      ]
+    },
+    {
+      "Route": "fonts/Vazirmatn-Thin.2lpmp399fy.woff2",
+      "AssetFile": "fonts/Vazirmatn-Thin.woff2",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "50796"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "font/woff2"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"+l/ww5Ywsh6F8BTVyHjYDN6KtQzzwCLxF6IFRfDdb1Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 22 Jun 2022 15:34:13 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "2lpmp399fy"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-+l/ww5Ywsh6F8BTVyHjYDN6KtQzzwCLxF6IFRfDdb1Y="
+        },
+        {
+          "Name": "label",
+          "Value": "fonts/Vazirmatn-Thin.woff2"
+        }
+      ]
+    },
+    {
+      "Route": "fonts/Vazirmatn-Thin.woff2",
+      "AssetFile": "fonts/Vazirmatn-Thin.woff2",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "50796"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "font/woff2"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"+l/ww5Ywsh6F8BTVyHjYDN6KtQzzwCLxF6IFRfDdb1Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 22 Jun 2022 15:34:13 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-+l/ww5Ywsh6F8BTVyHjYDN6KtQzzwCLxF6IFRfDdb1Y="
+        }
+      ]
+    },
+    {
+      "Route": "images/Logo.9mkybhdlfb.png",
+      "AssetFile": "images/Logo.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "21827"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"H4SelrI9KZfOeTF0g6H7sIk+MwqiuaLFRKsD6USj73U=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 26 Oct 2025 04:15:42 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "9mkybhdlfb"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-H4SelrI9KZfOeTF0g6H7sIk+MwqiuaLFRKsD6USj73U="
+        },
+        {
+          "Name": "label",
+          "Value": "images/Logo.png"
+        }
+      ]
+    },
+    {
+      "Route": "images/Logo.png",
+      "AssetFile": "images/Logo.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "21827"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"H4SelrI9KZfOeTF0g6H7sIk+MwqiuaLFRKsD6USj73U=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 26 Oct 2025 04:15:42 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-H4SelrI9KZfOeTF0g6H7sIk+MwqiuaLFRKsD6USj73U="
+        }
+      ]
+    },
+    {
+      "Route": "images/LogoWhite.6lrqttf60l.png",
+      "AssetFile": "images/LogoWhite.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "20898"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Kk+a7SwXiOFZMySss5BVUS1BMwmKsh75XhRARUjrvKg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 28 Oct 2025 04:25:39 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "6lrqttf60l"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Kk+a7SwXiOFZMySss5BVUS1BMwmKsh75XhRARUjrvKg="
+        },
+        {
+          "Name": "label",
+          "Value": "images/LogoWhite.png"
+        }
+      ]
+    },
+    {
+      "Route": "images/LogoWhite.png",
+      "AssetFile": "images/LogoWhite.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "20898"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Kk+a7SwXiOFZMySss5BVUS1BMwmKsh75XhRARUjrvKg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 28 Oct 2025 04:25:39 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Kk+a7SwXiOFZMySss5BVUS1BMwmKsh75XhRARUjrvKg="
+        }
+      ]
+    },
+    {
+      "Route": "images/favicon.dkgsc32em1.png",
+      "AssetFile": "images/favicon.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3832"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"3VpX0MOlXgYJL7+hI1x4/tRP2WBUuvxlwasipeSubLM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 27 Oct 2025 06:18:47 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "dkgsc32em1"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-3VpX0MOlXgYJL7+hI1x4/tRP2WBUuvxlwasipeSubLM="
+        },
+        {
+          "Name": "label",
+          "Value": "images/favicon.png"
+        }
+      ]
+    },
+    {
+      "Route": "images/favicon.png",
+      "AssetFile": "images/favicon.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3832"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"3VpX0MOlXgYJL7+hI1x4/tRP2WBUuvxlwasipeSubLM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 27 Oct 2025 06:18:47 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-3VpX0MOlXgYJL7+hI1x4/tRP2WBUuvxlwasipeSubLM="
+        }
+      ]
+    },
+    {
+      "Route": "login.html",
+      "AssetFile": "login.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "13599"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ApWZjLUkqjFO3Wk9NgvCDVBqD3F6vK/+p7QKvc/HS8g=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 09 Nov 2025 04:08:51 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ApWZjLUkqjFO3Wk9NgvCDVBqD3F6vK/+p7QKvc/HS8g="
+        }
+      ]
+    },
+    {
+      "Route": "login.y0i7ij89o7.html",
+      "AssetFile": "login.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "13599"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ApWZjLUkqjFO3Wk9NgvCDVBqD3F6vK/+p7QKvc/HS8g=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 09 Nov 2025 04:08:51 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "y0i7ij89o7"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ApWZjLUkqjFO3Wk9NgvCDVBqD3F6vK/+p7QKvc/HS8g="
+        },
+        {
+          "Name": "label",
+          "Value": "login.html"
+        }
+      ]
+    },
+    {
+      "Route": "receipts/01.73q5umky71.txt",
+      "AssetFile": "receipts/01.txt",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "8"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"rTaU+F4jDSC+ayspGmzR8pS/sgjYYN1KTXi5C6B/3rw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 04 Nov 2025 06:24:35 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "73q5umky71"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-rTaU+F4jDSC+ayspGmzR8pS/sgjYYN1KTXi5C6B/3rw="
+        },
+        {
+          "Name": "label",
+          "Value": "receipts/01.txt"
+        }
+      ]
+    },
+    {
+      "Route": "receipts/01.txt",
+      "AssetFile": "receipts/01.txt",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "8"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"rTaU+F4jDSC+ayspGmzR8pS/sgjYYN1KTXi5C6B/3rw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 04 Nov 2025 06:24:35 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-rTaU+F4jDSC+ayspGmzR8pS/sgjYYN1KTXi5C6B/3rw="
+        }
+      ]
+    },
+    {
+      "Route": "receipts/16b870bd-040c-4931-8883-76ad085805fd_3X4 New_restored.jpeg",
+      "AssetFile": "receipts/16b870bd-040c-4931-8883-76ad085805fd_3X4 New_restored.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "128799"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hwp1cWPYSCrw8n2WPMQdoAafdYgDUCOGMJoecYKMnGc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 09 Nov 2025 04:16:25 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-hwp1cWPYSCrw8n2WPMQdoAafdYgDUCOGMJoecYKMnGc="
+        }
+      ]
+    },
+    {
+      "Route": "receipts/16b870bd-040c-4931-8883-76ad085805fd_3X4 New_restored.pgq2b6wd8v.jpeg",
+      "AssetFile": "receipts/16b870bd-040c-4931-8883-76ad085805fd_3X4 New_restored.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "128799"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hwp1cWPYSCrw8n2WPMQdoAafdYgDUCOGMJoecYKMnGc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 09 Nov 2025 04:16:25 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "pgq2b6wd8v"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-hwp1cWPYSCrw8n2WPMQdoAafdYgDUCOGMJoecYKMnGc="
+        },
+        {
+          "Name": "label",
+          "Value": "receipts/16b870bd-040c-4931-8883-76ad085805fd_3X4 New_restored.jpeg"
+        }
+      ]
+    },
+    {
+      "Route": "receipts/28d18deb-45a9-4a41-b47d-097960988a38_3X4 New_restored.jpeg",
+      "AssetFile": "receipts/28d18deb-45a9-4a41-b47d-097960988a38_3X4 New_restored.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "128799"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hwp1cWPYSCrw8n2WPMQdoAafdYgDUCOGMJoecYKMnGc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 04 Nov 2025 06:43:08 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-hwp1cWPYSCrw8n2WPMQdoAafdYgDUCOGMJoecYKMnGc="
+        }
+      ]
+    },
+    {
+      "Route": "receipts/28d18deb-45a9-4a41-b47d-097960988a38_3X4 New_restored.pgq2b6wd8v.jpeg",
+      "AssetFile": "receipts/28d18deb-45a9-4a41-b47d-097960988a38_3X4 New_restored.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "128799"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hwp1cWPYSCrw8n2WPMQdoAafdYgDUCOGMJoecYKMnGc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 04 Nov 2025 06:43:08 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "pgq2b6wd8v"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-hwp1cWPYSCrw8n2WPMQdoAafdYgDUCOGMJoecYKMnGc="
+        },
+        {
+          "Name": "label",
+          "Value": "receipts/28d18deb-45a9-4a41-b47d-097960988a38_3X4 New_restored.jpeg"
+        }
+      ]
+    },
+    {
+      "Route": "receipts/3d14d1ff-b20b-435c-a44f-8ed127b67e99_3X4 New_restored.jpeg",
+      "AssetFile": "receipts/3d14d1ff-b20b-435c-a44f-8ed127b67e99_3X4 New_restored.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "128799"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hwp1cWPYSCrw8n2WPMQdoAafdYgDUCOGMJoecYKMnGc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 04 Nov 2025 06:40:59 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-hwp1cWPYSCrw8n2WPMQdoAafdYgDUCOGMJoecYKMnGc="
+        }
+      ]
+    },
+    {
+      "Route": "receipts/3d14d1ff-b20b-435c-a44f-8ed127b67e99_3X4 New_restored.pgq2b6wd8v.jpeg",
+      "AssetFile": "receipts/3d14d1ff-b20b-435c-a44f-8ed127b67e99_3X4 New_restored.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "128799"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hwp1cWPYSCrw8n2WPMQdoAafdYgDUCOGMJoecYKMnGc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 04 Nov 2025 06:40:59 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "pgq2b6wd8v"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-hwp1cWPYSCrw8n2WPMQdoAafdYgDUCOGMJoecYKMnGc="
+        },
+        {
+          "Name": "label",
+          "Value": "receipts/3d14d1ff-b20b-435c-a44f-8ed127b67e99_3X4 New_restored.jpeg"
+        }
+      ]
+    },
+    {
+      "Route": "receipts/536bdd6d-7363-4048-82b1-cde7fb543b93_3X4 New_restored.jpeg",
+      "AssetFile": "receipts/536bdd6d-7363-4048-82b1-cde7fb543b93_3X4 New_restored.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "128799"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hwp1cWPYSCrw8n2WPMQdoAafdYgDUCOGMJoecYKMnGc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 04 Nov 2025 10:58:50 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-hwp1cWPYSCrw8n2WPMQdoAafdYgDUCOGMJoecYKMnGc="
+        }
+      ]
+    },
+    {
+      "Route": "receipts/536bdd6d-7363-4048-82b1-cde7fb543b93_3X4 New_restored.pgq2b6wd8v.jpeg",
+      "AssetFile": "receipts/536bdd6d-7363-4048-82b1-cde7fb543b93_3X4 New_restored.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "128799"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hwp1cWPYSCrw8n2WPMQdoAafdYgDUCOGMJoecYKMnGc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 04 Nov 2025 10:58:50 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "pgq2b6wd8v"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-hwp1cWPYSCrw8n2WPMQdoAafdYgDUCOGMJoecYKMnGc="
+        },
+        {
+          "Name": "label",
+          "Value": "receipts/536bdd6d-7363-4048-82b1-cde7fb543b93_3X4 New_restored.jpeg"
+        }
+      ]
+    },
+    {
+      "Route": "receipts/6f90e156-5fe8-4714-a601-046ffe8e8c34_3X4 New_restored.jpeg",
+      "AssetFile": "receipts/6f90e156-5fe8-4714-a601-046ffe8e8c34_3X4 New_restored.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "128799"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hwp1cWPYSCrw8n2WPMQdoAafdYgDUCOGMJoecYKMnGc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 04 Nov 2025 14:16:19 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-hwp1cWPYSCrw8n2WPMQdoAafdYgDUCOGMJoecYKMnGc="
+        }
+      ]
+    },
+    {
+      "Route": "receipts/6f90e156-5fe8-4714-a601-046ffe8e8c34_3X4 New_restored.pgq2b6wd8v.jpeg",
+      "AssetFile": "receipts/6f90e156-5fe8-4714-a601-046ffe8e8c34_3X4 New_restored.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "128799"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hwp1cWPYSCrw8n2WPMQdoAafdYgDUCOGMJoecYKMnGc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 04 Nov 2025 14:16:19 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "pgq2b6wd8v"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-hwp1cWPYSCrw8n2WPMQdoAafdYgDUCOGMJoecYKMnGc="
+        },
+        {
+          "Name": "label",
+          "Value": "receipts/6f90e156-5fe8-4714-a601-046ffe8e8c34_3X4 New_restored.jpeg"
+        }
+      ]
+    },
+    {
+      "Route": "signup.html",
+      "AssetFile": "signup.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6595"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lsSZm9B4Qqfzpa/uhd8tlAohhqfuNGmtg50qnG3aq/c=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 04 Nov 2025 09:57:59 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-lsSZm9B4Qqfzpa/uhd8tlAohhqfuNGmtg50qnG3aq/c="
+        }
+      ]
+    },
+    {
+      "Route": "signup.js",
+      "AssetFile": "signup.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4492"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"M8wO8bqzB+F9eaZ5JWSr7C9dUn2q2spW4jFhaiguXng=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 04 Nov 2025 10:24:23 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-M8wO8bqzB+F9eaZ5JWSr7C9dUn2q2spW4jFhaiguXng="
+        }
+      ]
+    },
+    {
+      "Route": "signup.yicw4o9jbm.html",
+      "AssetFile": "signup.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6595"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lsSZm9B4Qqfzpa/uhd8tlAohhqfuNGmtg50qnG3aq/c=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 04 Nov 2025 09:57:59 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "yicw4o9jbm"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-lsSZm9B4Qqfzpa/uhd8tlAohhqfuNGmtg50qnG3aq/c="
+        },
+        {
+          "Name": "label",
+          "Value": "signup.html"
+        }
+      ]
+    },
+    {
+      "Route": "signup.zgt4yf6c7q.js",
+      "AssetFile": "signup.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4492"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"M8wO8bqzB+F9eaZ5JWSr7C9dUn2q2spW4jFhaiguXng=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 04 Nov 2025 10:24:23 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "zgt4yf6c7q"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-M8wO8bqzB+F9eaZ5JWSr7C9dUn2q2spW4jFhaiguXng="
+        },
+        {
+          "Name": "label",
+          "Value": "signup.js"
+        }
+      ]
+    },
+    {
+      "Route": "style.css",
+      "AssetFile": "style.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "10166"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tts+xTSw5br4PVaLDLIBTfh4BfbS+sMgUc4ngZmB1QY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Nov 2025 08:20:59 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-tts+xTSw5br4PVaLDLIBTfh4BfbS+sMgUc4ngZmB1QY="
+        }
+      ]
+    },
+    {
+      "Route": "style.ml4wx5l46n.css",
+      "AssetFile": "style.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "10166"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tts+xTSw5br4PVaLDLIBTfh4BfbS+sMgUc4ngZmB1QY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Nov 2025 08:20:59 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ml4wx5l46n"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-tts+xTSw5br4PVaLDLIBTfh4BfbS+sMgUc4ngZmB1QY="
+        },
+        {
+          "Name": "label",
+          "Value": "style.css"
+        }
+      ]
+    },
+    {
+      "Route": "user-analysis.js",
+      "AssetFile": "user-analysis.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7785"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kymJgdo4d8c0lc9+EdJKpKWP60k7lmS1JAUSgd5PlXM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Nov 2025 08:14:32 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-kymJgdo4d8c0lc9+EdJKpKWP60k7lmS1JAUSgd5PlXM="
+        }
+      ]
+    },
+    {
+      "Route": "user-analysis.re4pz5pmzf.js",
+      "AssetFile": "user-analysis.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7785"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kymJgdo4d8c0lc9+EdJKpKWP60k7lmS1JAUSgd5PlXM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Nov 2025 08:14:32 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "re4pz5pmzf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-kymJgdo4d8c0lc9+EdJKpKWP60k7lmS1JAUSgd5PlXM="
+        },
+        {
+          "Name": "label",
+          "Value": "user-analysis.js"
+        }
+      ]
+    },
+    {
+      "Route": "user-profile.4xop8iwc81.js",
+      "AssetFile": "user-profile.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7537"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"aNrXLLChEC4+4UohQYKyePhtWC7YoJiHDIhWEK0766M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 09 Nov 2025 04:10:06 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4xop8iwc81"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-aNrXLLChEC4+4UohQYKyePhtWC7YoJiHDIhWEK0766M="
+        },
+        {
+          "Name": "label",
+          "Value": "user-profile.js"
+        }
+      ]
+    },
+    {
+      "Route": "user-profile.js",
+      "AssetFile": "user-profile.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7537"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"aNrXLLChEC4+4UohQYKyePhtWC7YoJiHDIhWEK0766M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 09 Nov 2025 04:10:06 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-aNrXLLChEC4+4UohQYKyePhtWC7YoJiHDIhWEK0766M="
+        }
+      ]
+    },
+    {
+      "Route": "user-receipt-upload.js",
+      "AssetFile": "user-receipt-upload.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5663"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"T175mCaBQDUHfABkCLdF19OaZGwexia7ibHUYoKQOIU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 09 Nov 2025 04:16:12 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-T175mCaBQDUHfABkCLdF19OaZGwexia7ibHUYoKQOIU="
+        }
+      ]
+    },
+    {
+      "Route": "user-receipt-upload.v85ncid8w8.js",
+      "AssetFile": "user-receipt-upload.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5663"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"T175mCaBQDUHfABkCLdF19OaZGwexia7ibHUYoKQOIU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 09 Nov 2025 04:16:12 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "v85ncid8w8"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-T175mCaBQDUHfABkCLdF19OaZGwexia7ibHUYoKQOIU="
+        },
+        {
+          "Name": "label",
+          "Value": "user-receipt-upload.js"
+        }
+      ]
+    },
+    {
+      "Route": "user-subscriptions.ir8wmmldgs.js",
+      "AssetFile": "user-subscriptions.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3311"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"oo11RK5Y6qfCzkq1MV4WGS5PzT37NXER4hGFwbufEVo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 05 Nov 2025 06:03:14 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ir8wmmldgs"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-oo11RK5Y6qfCzkq1MV4WGS5PzT37NXER4hGFwbufEVo="
+        },
+        {
+          "Name": "label",
+          "Value": "user-subscriptions.js"
+        }
+      ]
+    },
+    {
+      "Route": "user-subscriptions.js",
+      "AssetFile": "user-subscriptions.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3311"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"oo11RK5Y6qfCzkq1MV4WGS5PzT37NXER4hGFwbufEVo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 05 Nov 2025 06:03:14 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-oo11RK5Y6qfCzkq1MV4WGS5PzT37NXER4hGFwbufEVo="
+        }
+      ]
+    },
+    {
+      "Route": "user.53r5b7qpwu.html",
+      "AssetFile": "user.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5697"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"n6AjJrvhW9Gh5xzrGKexJf2Jq2spjmxWmhN45D6x9D8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Nov 2025 10:46:01 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "53r5b7qpwu"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-n6AjJrvhW9Gh5xzrGKexJf2Jq2spjmxWmhN45D6x9D8="
+        },
+        {
+          "Name": "label",
+          "Value": "user.html"
+        }
+      ]
+    },
+    {
+      "Route": "user.html",
+      "AssetFile": "user.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5697"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"n6AjJrvhW9Gh5xzrGKexJf2Jq2spjmxWmhN45D6x9D8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Nov 2025 10:46:01 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-n6AjJrvhW9Gh5xzrGKexJf2Jq2spjmxWmhN45D6x9D8="
+        }
+      ]
+    }
+  ]
+}
